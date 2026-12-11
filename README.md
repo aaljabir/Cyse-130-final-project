@@ -4,7 +4,7 @@ CYSE 130 final project. You fell asleep in the engineering basement during final
 
 **Team:** Abdulrahman Al Jabir, Manas Chovatia, Akar Jwanmery, Leandro Murillo, Achuta Tanniru
 
-## How to run
+## How to run 
 
 ```
 python main.py
