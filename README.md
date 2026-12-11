@@ -20,10 +20,10 @@ Needs Python 3.10+. Type the number of an option and hit Enter. Moving or doing 
 
 ## Endings
 
-- Clean Escape: out the front doors with the keycard
-- Unlock Everything: hack the terminal and cancel the lockdown
-- Breakfast with Gary: help Gary, get pancakes
-- Caught: timer runs out or stamina hits 0
+- Clean Escape: out the front doors with the keycard.
+- Unlock Everything: hack the terminal and cancel the lockdown.
+- Breakfast with Gary: help Gary, get pancakes.
+- Caught: timer runs out or stamina hits 0. 
 
 ## Locations / events
 
