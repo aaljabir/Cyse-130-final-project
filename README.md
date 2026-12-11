@@ -31,18 +31,18 @@ Basement Lab (start, lockdown alarm), Main Hallway, Vending Alcove, Server Room 
 
 ## NPCs
 
-- Priya (sleepy TA): gives you a quarter, and if you give her an energy drink she tells you the cipher shift
-- VEND-O-TRON 3000: takes your quarter and asks a riddle
-- Pickles (raccoon): has Gary's stolen keycard, trades it for a granola bar
-- Gary (janitor): tells you about Pickles, opens the dock if you help him
+- Priya (sleepy TA): gives you a quarter, and if you give her an energy drink she tells you the cipher shift.
+- VEND-O-TRON 3000: takes your quarter and asks a riddle.
+- Pickles (raccoon): has Gary's stolen keycard, trades it for a granola bar.
+- Gary (janitor): tells you about Pickles, opens the dock if you help him.
 
 ## Items
 
-- quarter: pay the vending machine
-- granola bar: trade to Pickles, or eat for +1 stamina
-- energy drink: +3 stamina, or give to Priya for the hint
-- sticky note: narrows the terminal shift down to 1-5
-- keycard: opens the front doors
+- quarter: pay the vending machine.
+- granola bar: trade to Pickles, or eat for +1 stamina.
+- energy drink: +3 stamina, or give to Priya for the hint.
+- sticky note: narrows the terminal shift down to 1-5.
+- keycard: opens the front doors.
 
 ## Challenges
 
